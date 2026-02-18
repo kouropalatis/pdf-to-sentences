@@ -1,0 +1,8 @@
+latest.zip
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest_output.txt
+pytest_out.txt
+page0_layout.txt
+scholia_sent.txt
