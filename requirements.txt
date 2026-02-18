@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pdfplumber
+nltk
+requests
+python-multipart
